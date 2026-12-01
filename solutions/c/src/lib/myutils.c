@@ -12,6 +12,22 @@ bool is_prime(long num) {
   return true;
 }
 
+int min3(int a, int b, int c) {
+  if (a <= b && a <= c)
+    return 0;
+  if (b <= a && b <= c)
+    return 1;
+  return 2;
+}
+
+int max3(int a, int b, int c) {
+  if (a >= b && a >= c)
+    return 0;
+  if (b >= a && b >= c)
+    return 1;
+  return 2;
+}
+
 double distance(Point *p1, Point *p2) {
   return sqrt(
     pow((p1->x - p2->x), 2)

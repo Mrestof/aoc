@@ -7,6 +7,9 @@ typedef long long ll;
 
 bool is_prime(long a);
 
+int min3(int a, int b, int c);
+int max3(int a, int b, int c);
+
 typedef struct {
   double x, y, z;
 } Point;
