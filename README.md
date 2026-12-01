@@ -8,6 +8,10 @@ Advent of Code.
 If you want to run some of the solutions yourself, follow the appropriate
 section below.
 
+### 2026 C [1/12]
+
+Same as in 2025 (though I do plan on adding criterion as a test framework)
+
 ### 2025 C [8.5/12]
 
 1. Have the required tools installed
