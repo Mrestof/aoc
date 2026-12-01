@@ -92,7 +92,7 @@ gcc_includes=\
 gcc_optimizations=\
 '-O2'
 gcc_sanitizations=\
-'-fsanitize=undefined'
+'-fsanitize=undefined,address'
 
 printf '##############################\n'
 printf '%s\n' "$filename"
