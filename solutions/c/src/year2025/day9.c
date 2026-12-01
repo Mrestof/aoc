@@ -113,9 +113,9 @@ static bool is_valid_direction(Tile *from, int x, int y) {
     q2 = false;
 
   if (prev->x == from->x)
-    if (prev->y > from->y)
+    if (prev->y > from->y) {
       // up
-      ;
+    }
     else {
       // down
       swapb(&q1, &q3);
