@@ -90,7 +90,7 @@ gcc_debug_options=\
 gcc_includes=\
 '-L.bin/lib -Isrc/lib -lmyutils -lm'
 gcc_optimizations=\
-'-O2'
+'-O0'
 gcc_sanitizations=\
 '-fsanitize=undefined,address'
 
