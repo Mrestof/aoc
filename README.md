@@ -8,7 +8,7 @@ Advent of Code.
 If you want to run some of the solutions yourself, follow the appropriate
 section below.
 
-### 2026 C [2/12]
+### 2026 C [3/12]
 
 Same as in 2025 (though I do plan on adding criterion as a test framework)
 
