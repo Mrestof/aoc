@@ -1,5 +1,2 @@
 CompileFlags:
   Compiler: gcc
-  Add:
-    - "-xc"
-    - "-I../lib/"
